@@ -1,1 +1,1 @@
-This work is a product of Mahd Afzal, Aditya Soni, Fogil Zheng, Annie Ding, Prem Elango, and Cainan 
+This work is a product of Mahd Afzal, Aditya Soni, Fogil Zheng, Annie Ding, Prem Elango, and Cainan Kousol-Graham.
