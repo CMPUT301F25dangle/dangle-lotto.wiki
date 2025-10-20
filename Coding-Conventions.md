@@ -1,6 +1,4 @@
-# Welcome gamers
-
-## Coding Conventions
+# Coding Conventions
 - descriptive variable/method/class names
 - variable names in camelCase
 - booleasn should start with is/has/can
