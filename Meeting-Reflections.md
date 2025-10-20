@@ -1,0 +1,17 @@
+Reflections for each person after every meeting. Each person must answer these three questions
+```
+What did you do?
+What will you do?
+What issues are you facing?
+```
+# October 16
+### Mahd
+What did you do?
+- created the kanban board and set up the views
+- added all user stories
+- set risk level for each user story
+What will you do?
+- finalize fibonacci sequence ranking
+- create the wiki
+What issues are you facing?
+- N/A
