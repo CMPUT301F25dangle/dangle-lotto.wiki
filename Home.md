@@ -18,6 +18,6 @@ Welcome to the dangle-lotto wiki!
 
 [Scrum Board](https://github.com/orgs/CMPUT301F25dangle/projects/1)
 
-[Work Distribution] (https://github.com/CMPUT301F25dangle/dangle-lotto/wiki/Work-Distribution#pre-development-project-part-2)
+[Work Distribution](https://github.com/CMPUT301F25dangle/dangle-lotto/wiki/Work-Distribution#pre-development-project-part-2)
 
-[Post Meeting Reflection] (hh)
+[Post Meeting Reflection](hh)
