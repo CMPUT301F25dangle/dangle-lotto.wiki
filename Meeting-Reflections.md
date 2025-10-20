@@ -1,4 +1,4 @@
-Reflections for each person after every meeting. Each person must answer these three questions
+Reflections for each person before/during each meeting so you know what to discuss. Each person must answer these three questions
 ```
 What did you do?
 What will you do?
