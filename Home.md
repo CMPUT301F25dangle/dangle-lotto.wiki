@@ -8,6 +8,8 @@ Welcome to the dangle-lotto wiki!
 
 [Scrum Board](https://github.com/orgs/CMPUT301F25dangle/projects/1)
 
+[Meeting Minutes]
+
 # Pre-Development: Project Part 2
 
 [UI Mockup](https://www.figma.com/design/NtqO2brFqjmW6djFi741Es/dangle-lotto?node-id=0-1&t=prDmrkMooqrBiMaA-1)
@@ -16,4 +18,6 @@ Welcome to the dangle-lotto wiki!
 
 [Scrum Board](https://github.com/orgs/CMPUT301F25dangle/projects/1)
 
-[Work Distribution] (hh)
+[Work Distribution] (https://github.com/CMPUT301F25dangle/dangle-lotto/wiki/Work-Distribution#pre-development-project-part-2)
+
+[Post Meeting Reflection] (hh)
