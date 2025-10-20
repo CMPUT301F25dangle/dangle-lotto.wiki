@@ -8,7 +8,7 @@ Welcome to the dangle-lotto wiki!
 
 [Scrum Board](https://github.com/orgs/CMPUT301F25dangle/projects/1)
 
-[Meeting Minutes]
+[Meeting Minutes](https://github.com/CMPUT301F25dangle/dangle-lotto/wiki/Meeting-Minutes)
 
 # Pre-Development: Project Part 2
 
