@@ -73,3 +73,15 @@ What will you do?
 
 What issues are you facing?
 - N/A
+
+### Cainan 
+
+What did you do? 
+- Worked on CRC cards
+- Got feedback from group members
+
+What will you do? 
+- Review and finalize CRC cards
+
+What issues are you facing? 
+- N/A
