@@ -18,3 +18,16 @@ What will you do?
 
 What issues are you facing?
 - N/A
+
+### Fogil
+
+What did you do?
+- added all user stories
+- set risk level for each user story
+
+What will you do?
+- finalize fibonacci sequence ranking
+- update the wiki
+
+What issues are you facing?
+- N/A
