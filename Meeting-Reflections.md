@@ -59,3 +59,16 @@ What will you do?
 
 What issues are you facing?
 - N/A
+
+### Aditya
+
+What did you do? 
+- Worked on Figma UI
+- Got feedback from TA and group members
+
+What will you do?
+- Review and finalize the UI
+- Upload UI to github
+
+What issues are you facing?
+- N/A
