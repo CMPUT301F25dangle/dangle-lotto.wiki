@@ -45,3 +45,16 @@ What will you do?
 - update the wiki
 What issues are you facing?
 - N/A
+
+### Prem
+
+What did you do?
+- brainstormed class structure for project
+- consulted teammates on UI mockup design
+
+What will you do?
+- review and finalize CRC cards
+- update the wiki
+
+What issues are you facing?
+- N/A
