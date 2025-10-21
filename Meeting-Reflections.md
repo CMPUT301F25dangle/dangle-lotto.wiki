@@ -43,6 +43,7 @@ What will you do?
 
 - Finalize UI mockup
 - update the wiki
+
 What issues are you facing?
 - N/A
 
