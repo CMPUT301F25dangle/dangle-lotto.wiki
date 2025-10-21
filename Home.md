@@ -12,7 +12,7 @@ Welcome to the dangle-lotto wiki!
 
 [UI Mockup](https://github.com/CMPUT301F25dangle/dangle-lotto/wiki/UI-Mockup)
 
-[CRC Cards](https://www.figma.com/board/Lv3h2d8r90LrzHi3rb7Tc5/CRC-for-Project-part-2?node-id=0-1&t=cLtMv6NuDo5xbiRy-1)
+[CRC Cards](https://github.com/CMPUT301F25dangle/dangle-lotto/wiki/CRC-Cards)
 
 [Scrum Board](https://github.com/orgs/CMPUT301F25dangle/projects/1)
 
