@@ -1,2 +1,4 @@
 <img width="7138" height="7302" alt="User, Organizer, Admin Sequences" src="https://github.com/user-attachments/assets/b8a42855-d8b0-4cb5-bec0-c2977ce39677" />
 <img width="6031" height="6648" alt="User Interface Mockups With Comments" src="https://github.com/user-attachments/assets/9b93268f-b306-4936-b98e-ee20fefff069" />
+
+[Admin Deleting Event View.pdf](https://github.com/user-attachments/files/23031447/Admin.Deleting.Event.View.pdf)
