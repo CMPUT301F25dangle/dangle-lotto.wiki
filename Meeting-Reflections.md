@@ -56,6 +56,7 @@ What did you do?
 What will you do?
 - review and finalize CRC cards
 - update the wiki
+- upload CRC cards to github
 
 What issues are you facing?
 - N/A
