@@ -22,6 +22,7 @@ What issues are you facing?
 ### Fogil
 
 What did you do?
+- worked on kanban board
 - added all user stories
 - set risk level for each user story
 
