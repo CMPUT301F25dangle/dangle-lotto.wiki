@@ -5,6 +5,7 @@ What will you do?
 What issues are you facing?
 ```
 # October 16
+
 ### Mahd
 
 What did you do?
@@ -85,3 +86,207 @@ What will you do?
 
 What issues are you facing? 
 - N/A
+
+# October 23
+
+### Mahd
+
+What did you do? 
+- 
+
+What will you do? 
+- 
+
+What issues are you facing? 
+- 
+
+### Aditya
+
+What did you do? 
+- 
+
+What will you do? 
+- 
+
+What issues are you facing? 
+- 
+
+### Annie
+
+What did you do? 
+- 
+
+What will you do? 
+- 
+
+What issues are you facing? 
+- 
+
+### Fogil
+
+What did you do? 
+- 
+
+What will you do? 
+- 
+
+What issues are you facing? 
+- 
+
+### Prem
+
+What did you do? 
+- 
+
+What will you do? 
+- 
+
+What issues are you facing? 
+- 
+
+### Cainan
+
+What did you do? 
+- 
+
+What will you do? 
+- 
+
+What issues are you facing? 
+- 
+
+# October 30
+
+### Mahd
+
+What did you do? 
+- 
+
+What will you do? 
+- 
+
+What issues are you facing? 
+- 
+
+### Aditya
+
+What did you do? 
+- 
+
+What will you do? 
+- 
+
+What issues are you facing? 
+- 
+
+### Annie
+
+What did you do? 
+- 
+
+What will you do? 
+- 
+
+What issues are you facing? 
+- 
+
+### Fogil
+
+What did you do? 
+- 
+
+What will you do? 
+- 
+
+What issues are you facing? 
+- 
+
+### Prem
+
+What did you do? 
+- 
+
+What will you do? 
+- 
+
+What issues are you facing? 
+- 
+
+### Cainan
+
+What did you do? 
+- 
+
+What will you do? 
+- 
+
+What issues are you facing? 
+- 
+
+# November 6
+
+### Mahd
+
+What did you do? 
+- 
+
+What will you do? 
+- 
+
+What issues are you facing? 
+- 
+
+### Aditya
+
+What did you do? 
+- 
+
+What will you do? 
+- 
+
+What issues are you facing? 
+- 
+
+### Annie
+
+What did you do? 
+- 
+
+What will you do? 
+- 
+
+What issues are you facing? 
+- 
+
+### Fogil
+
+What did you do? 
+- 
+
+What will you do? 
+- 
+
+What issues are you facing? 
+- 
+
+### Prem
+
+What did you do? 
+- 
+
+What will you do? 
+- 
+
+What issues are you facing? 
+- 
+
+### Cainan
+
+What did you do? 
+- 
+
+What will you do? 
+- 
+
+What issues are you facing? 
+- 
