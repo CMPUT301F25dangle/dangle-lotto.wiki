@@ -139,14 +139,17 @@ What issues are you facing?
 
 ### Prem
 
-What did you do? 
-- 
+What did you do?
+- Reviewed, finalized and completed CRC cards
+- uploaded CRC cards to github
+- updated wiki
 
-What will you do? 
-- 
+What will you do?
+- Work on login and signup features 
+- Work on US 01.02.01 Provide personal info to the app to create a profile
 
-What issues are you facing? 
-- 
+What issues are you facing?
+- midterms 😭 
 
 ### Cainan
 
@@ -215,14 +218,17 @@ What issues are you facing?
 
 ### Prem
 
-What did you do? 
-- 
+What did you do?
+- Completed login and signup fragments (including Firebase connection and creating user object)
+- Completed US 01.02.01
 
-What will you do? 
-- 
+What will you do?
+- Create the notifications class and listview in the notifications fragment
+- US 01.04.02 Notification upon not being chosen for the lottery
+- US 01.04.01 Notification upon being chosen by waiting list
 
-What issues are you facing? 
-- 
+What issues are you facing?
+- assignments from other classes 
 
 ### Cainan
 
@@ -292,14 +298,18 @@ What issues are you facing?
 
 ### Prem
 
-What did you do? 
-- 
+What did you do?
+- Created the notifications class and listview for notifications 
+- Completed US 01.04.01 
+- Completed US 01.04.02
 
-What will you do? 
-- 
+What will you do?
+- Update comments and javadocs for code
+- Write unit and ui tests
+- Update UML 
 
-What issues are you facing? 
-- 
+What issues are you facing?
+- due tomorrow at 5pm ⚰️ 
 
 ### Cainan
 
