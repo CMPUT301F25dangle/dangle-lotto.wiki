@@ -130,13 +130,13 @@ What issues are you facing?
 ### Fogil
 
 What did you do? 
-- 
+- Finished kanban board
 
 What will you do? 
-- 
+- Work on events class then maybe user stories
 
 What issues are you facing? 
-- 
+- N/A
 
 ### Prem
 
@@ -211,13 +211,16 @@ What issues are you facing?
 ### Fogil
 
 What did you do? 
-- 
+- Most of event class
 
 What will you do? 
-- 
+- US 02.02.01 View list of entrants who joined waiting list
+- US 02.02.01 View list of all chosen entrants
+- US 02.06.02 See list of all cancelled entrants
+- US 02.06.03 See final list of entrants enrolled for the event
 
 What issues are you facing? 
-- 
+- Some funny business in xml but its fine
 
 ### Prem
 
