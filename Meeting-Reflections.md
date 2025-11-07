@@ -41,7 +41,6 @@ What did you do?
 with variance and average
 
 What will you do?
-
 - Finalize UI mockup
 - update the wiki
 
@@ -103,13 +102,15 @@ What issues are you facing?
 ### Aditya
 
 What did you do? 
-- 
+- Finished the figma
 
 What will you do? 
-- 
+- Start working on UML diligently 
+- Start a user story
+- Trying to have one more large group meeting
 
 What issues are you facing? 
-- 
+- CMPUT 301
 
 ### Annie
 
@@ -171,13 +172,17 @@ What issues are you facing?
 ### Aditya
 
 What did you do? 
-- 
+- I finished a user story, made recycler view and adapter that everyone can use to show list of events
+- Worked on UML
 
 What will you do? 
-- 
+- Continue working on UML
+- Do testing
+- Javadocs
 
 What issues are you facing? 
-- 
+- Need firebase manager to link up code
+- Do not understand how view model works
 
 ### Annie
 
@@ -239,6 +244,8 @@ What issues are you facing?
 ### Aditya
 
 What did you do? 
+- Figured our view model
+- Connected all my stuff to firebase manager
 - 
 
 What will you do? 
