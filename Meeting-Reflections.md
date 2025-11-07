@@ -116,13 +116,15 @@ What issues are you facing?
 ### Annie
 
 What did you do? 
-- 
+- Finished the figma
 
 What will you do? 
-- 
+- Input the ui colours
+- develop a UML
+- Create events page
 
 What issues are you facing? 
-- 
+- Unable to make group meeting due to other obligations - will get updates from after
 
 ### Fogil
 
@@ -189,13 +191,16 @@ What issues are you facing?
 ### Annie
 
 What did you do? 
-- 
+- Worked on UML
+- Helped develop plan of action
 
 What will you do? 
-- 
+- Create Notification and Picture class
+- Flesh out the UML to be more accurate and robust
 
 What issues are you facing? 
-- 
+- Confused on the order of events to do
+- user stories are barricaded by lack of classes
 
 ### Fogil
 
@@ -261,13 +266,18 @@ What issues are you facing?
 ### Annie
 
 What did you do? 
-- 
+- Added ui colours
+- Finished UML
+- Started create events page and assigned user stories
 
 What will you do? 
-- 
+- Update figma to fix the issues from Part 2
+- Finish ability to create events
+- figure out how to do QR code
 
 What issues are you facing? 
-- 
+- Do not know how to create a QR code
+- sleep deprivation
 
 ### Fogil
 
