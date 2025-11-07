@@ -16,5 +16,4 @@
 ## User, Organizer, Admin Sequences After P2 Feedback
 [PDF](https://github.com/user-attachments/files/23427254/Frame.45.pdf)
 
-<img width="6083" alt="image" src="https://github.com/user-attachments/assets/d25ba4cf-4b82-4521-be57-b7e9d377dacc" />
-
+<img width="7022" alt="image" src="https://github.com/user-attachments/assets/fac4d082-51d5-4dac-a331-4f27d48fe442" />
