@@ -91,13 +91,14 @@ What issues are you facing?
 ### Mahd
 
 What did you do? 
-- 
+- finalized kanban board
+- set up the wiki
 
 What will you do? 
-- 
+- help make a UML for the data model
 
 What issues are you facing? 
-- 
+- not sure how to structure our app to make development easy
 
 ### Aditya
 
@@ -167,13 +168,15 @@ What issues are you facing?
 ### Mahd
 
 What did you do? 
-- 
+- implemented base code for firebasemanager and user and event class
+- made a streamlined api that team members can use to help with the UI
 
 What will you do? 
-- 
+- talk to my team members to see if they understand how the api works and make it better
 
 What issues are you facing? 
-- 
+- not sure if the methods to use are clear 
+- need to figure out how everything will interact with each other
 
 ### Aditya
 
@@ -246,13 +249,16 @@ What issues are you facing?
 ### Mahd
 
 What did you do? 
-- 
+- implemented testing
+- created a test database using firestore cli
+- implemented proper deletion of all users
 
 What will you do? 
-- 
+- finish unit testing
+- help finish the UML
 
 What issues are you facing? 
-- 
+- this thing is due tomorrow
 
 ### Aditya
 
