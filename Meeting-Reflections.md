@@ -106,7 +106,8 @@ What did you do?
 
 What will you do? 
 - Start working on UML diligently 
-- Start a user story
+- US 01.01.03 See a list of events and join them
+- View events list page
 - Trying to have one more large group meeting
 
 What issues are you facing? 
@@ -172,11 +173,12 @@ What issues are you facing?
 ### Aditya
 
 What did you do? 
-- I finished a user story, made recycler view and adapter that everyone can use to show list of events
+- Finished US 01.01.03 See a list of events and join them
 - Worked on UML
 
 What will you do? 
 - Continue working on UML
+- US 01.02.04 User can delete their own profile
 - Do testing
 - Javadocs
 
@@ -246,13 +248,15 @@ What issues are you facing?
 What did you do? 
 - Figured our view model
 - Connected all my stuff to firebase manager
-- 
+- Finished user story
 
 What will you do? 
-- 
+- Finish UML
+- Add javadocs
+- Talk to team about last minute changes
 
 What issues are you facing? 
-- 
+- There not enough time in life
 
 ### Annie
 
