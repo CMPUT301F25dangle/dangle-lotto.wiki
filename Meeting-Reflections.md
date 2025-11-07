@@ -155,13 +155,13 @@ What issues are you facing?
 ### Cainan
 
 What did you do? 
-- 
+- Finished CRC cards
 
 What will you do? 
-- 
+- Work on user stories
 
 What issues are you facing? 
-- 
+- N/A
 
 # October 30
 
@@ -239,13 +239,20 @@ What issues are you facing?
 ### Cainan
 
 What did you do? 
-- 
+- Continued work on user stories
 
 What will you do? 
-- 
+- US 01.01.01 Join Waiting List
+- US 01.01.02 Leave Waiting List
+- US 01.05.01 Select another person if one of the accepted ones decline
+- US 01.05.02 Ability to sign up/register when chose for the event
+- US 01.05.03 Decline an invite when chosen
+- US 01.05.04 Know how many total entrants in event
+- US 01.05.05 Have criteria and guidelines displayed for each event
+- US 01.06.02 Sign up for an event from event details 
 
 What issues are you facing? 
-- 
+- Dealing with firebase is hard
 
 # November 6
 
@@ -297,13 +304,13 @@ What issues are you facing?
 ### Fogil
 
 What did you do? 
-- 
+- Finished my stories
 
 What will you do? 
-- 
+- Managerial stuff
 
 What issues are you facing? 
-- 
+- N/A
 
 ### Prem
 
@@ -323,10 +330,17 @@ What issues are you facing?
 ### Cainan
 
 What did you do? 
-- 
+- Continued development of user stories
 
 What will you do? 
-- 
+- US 01.01.01 Join Waiting List
+- US 01.01.02 Leave Waiting List
+- US 01.05.01 Select another person if one of the accepted ones decline
+- US 01.05.02 Ability to sign up/register when chose for the event
+- US 01.05.03 Decline an invite when chosen
+- US 01.05.04 Know how many total entrants in event
+- US 01.05.05 Have criteria and guidelines displayed for each event
+- US 01.06.02 Sign up for an event from event details 
 
 What issues are you facing? 
-- 
+- N/A
