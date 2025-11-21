@@ -372,13 +372,14 @@ What issues are you facing?
 ### Annie
 
 What did you do?
-- 
+- Assigned myself part 4 user stories
 
 What will you do?
-- 
+- Work on admin stories
+- Finalized UI colours
 
 What issues are you facing?
-- 
+- Need to figure out swiping on listviews
 
 ### Aditya
 
