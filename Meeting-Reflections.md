@@ -344,3 +344,60 @@ What will you do?
 
 What issues are you facing? 
 - N/A
+
+# November 20
+
+### Mahd
+
+What did you do?
+- 
+
+What will you do?
+- 
+
+What issues are you facing?
+- 
+
+### Fogil
+
+What did you do?
+- 
+
+What will you do?
+- 
+
+What issues are you facing?
+- 
+
+### Annie
+
+What did you do?
+- 
+
+What will you do?
+- 
+
+What issues are you facing?
+- 
+
+### Aditya
+
+What did you do?
+- 
+
+What will you do?
+- 
+
+What issues are you facing?
+- 
+
+### Cainan
+
+What did you do?
+- 
+
+What will you do?
+- 
+
+What issues are you facing?
+- 
