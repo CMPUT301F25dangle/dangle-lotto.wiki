@@ -350,13 +350,16 @@ What issues are you facing?
 ### Mahd
 
 What did you do?
-- 
+- implemented images
+- fixed up create event page and added date picker
 
 What will you do?
-- 
+- fix up qr code generaation
+- add functionality to scan qr codes
+- make some firebasemanager edits to add functionality for retreiving all users and all events
 
 What issues are you facing?
-- 
+- not sure how to get accurate scanning of qr codes
 
 ### Fogil
 
