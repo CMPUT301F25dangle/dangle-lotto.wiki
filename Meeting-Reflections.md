@@ -384,13 +384,18 @@ What issues are you facing?
 ### Aditya
 
 What did you do?
-- 
+- Fixed up lots of bugs from previous stories
+- lots of patch work on other peoples stories and editting xmls
+- determined how to do testing
 
 What will you do?
-- 
+- write lots of tests
+- start working on user stories once again
+- try my best to keep everyone in the loop and get people started on their work 
 
 What issues are you facing?
-- 
+- team
+- testing sucks
 
 ### Cainan
 
