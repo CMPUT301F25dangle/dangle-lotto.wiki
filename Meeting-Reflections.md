@@ -364,13 +364,14 @@ What issues are you facing?
 ### Fogil
 
 What did you do?
-- 
+- Assigned myself part 4 user stories
 
 What will you do?
-- 
+- Write tests for functionality I created in part 3
+- Work on cases where applicants need to be redrawn.
 
 What issues are you facing?
-- 
+- Testing
 
 ### Annie
 
