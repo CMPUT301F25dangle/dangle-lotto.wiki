@@ -404,10 +404,11 @@ What issues are you facing?
 ### Cainan
 
 What did you do?
-- 
+- Assigned myself part 4 user stories
 
 What will you do?
-- 
+- US 01.07.01 Identified by device (no user/pass)
+- US 02.06.05 Export final list of entrants who enrolled for the event in CSV format
 
 What issues are you facing?
-- 
+- N/A
