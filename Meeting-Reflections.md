@@ -418,13 +418,16 @@ What issues are you facing?
 ### Mahd
 
 What did you do?
-- 
+- implemented qr code scanning
+- geolocation access
+- set up the your events page
 
 What will you do?
-- 
+- help lay out the notifications
+- work on the figma
 
 What issues are you facing?
-- 
+- not sure what the plan is for notifications
 
 ### Annie
 
