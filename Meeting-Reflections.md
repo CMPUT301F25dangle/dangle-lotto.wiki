@@ -412,3 +412,72 @@ What will you do?
 
 What issues are you facing?
 - N/A
+
+# November 27
+
+### Mahd
+
+What did you do?
+- 
+
+What will you do?
+- 
+
+What issues are you facing?
+- 
+
+### Annie
+
+What did you do?
+- 
+
+What will you do?
+- 
+
+What issues are you facing?
+- 
+
+### Aditya
+
+What did you do?
+- A lot of testing, small bug fixes, uml stuff (variety of things)
+
+What will you do?
+- helping everyone else fix their stories
+- more testing
+
+What issues are you facing?
+- not much
+
+### Prem
+
+What did you do?
+- 
+
+What will you do?
+- 
+
+What issues are you facing?
+- 
+
+### Cainan
+
+What did you do?
+- 
+
+What will you do?
+- 
+
+What issues are you facing?
+- 
+
+### Fogil
+
+What did you do?
+- 
+
+What will you do?
+- 
+
+What issues are you facing?
+- 
