@@ -432,13 +432,13 @@ What issues are you facing?
 ### Annie
 
 What did you do?
-- 
+- Implemented XMLs for all fragments and the admin-events user stories
 
 What will you do?
-- 
+- Finish the rest of the admin user stories and implement a logout function for admins
 
 What issues are you facing?
-- 
+- Current notification structure is incompatible with notifications admins must send
 
 ### Aditya
 
