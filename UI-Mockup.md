@@ -16,4 +16,13 @@
 ## User, Organizer, Admin Sequences After P2 Feedback
 [PDF](https://github.com/user-attachments/files/23427254/Frame.45.pdf)
 
-<img width="7022" alt="image" src="https://github.com/user-attachments/assets/fac4d082-51d5-4dac-a331-4f27d48fe442" />
+<img width="1200" alt="image" src="https://github.com/user-attachments/assets/fac4d082-51d5-4dac-a331-4f27d48fe442" />
+
+## User Interface Mockups With Comments P4
+
+<img width="1200" alt="Frame 60" src="https://github.com/user-attachments/assets/76797144-587d-4181-867b-9648e6bb5d8e" />
+
+## User, Organizer, Admin Sequences P4
+
+<img width="1200" alt="Frame 61" src="https://github.com/user-attachments/assets/0abaa524-d653-434f-a517-bf72c49bdb11" />
+
