@@ -19,10 +19,11 @@
 <img width="1200" alt="image" src="https://github.com/user-attachments/assets/fac4d082-51d5-4dac-a331-4f27d48fe442" />
 
 ## User Interface Mockups With Comments P4
+[PDF](https://github.com/user-attachments/files/23852617/Frame.60.pdf)
 
 <img width="1200" alt="Frame 60" src="https://github.com/user-attachments/assets/f5f85f12-b1a2-4f16-a261-e8f5a5547016" />
 
 ## User, Organizer, Admin Sequences P4
+[PDF](https://github.com/user-attachments/files/23852647/Frame.61.pdf)
 
 <img width="1200" alt="Frame 61" src="https://github.com/user-attachments/assets/0abaa524-d653-434f-a517-bf72c49bdb11" />
-
