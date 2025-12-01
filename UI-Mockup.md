@@ -20,7 +20,7 @@
 
 ## User Interface Mockups With Comments P4
 
-<img width="1200" alt="Frame 60" src="https://github.com/user-attachments/assets/76797144-587d-4181-867b-9648e6bb5d8e" />
+<img width="1200" alt="Frame 60" src="https://github.com/user-attachments/assets/f5f85f12-b1a2-4f16-a261-e8f5a5547016" />
 
 ## User, Organizer, Admin Sequences P4
 
