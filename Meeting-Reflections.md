@@ -474,10 +474,11 @@ What issues are you facing?
 ### Fogil
 
 What did you do?
-- 
+- I worked on my user stories
 
 What will you do?
-- 
+- Make the UML
+- Work on Figma if possible
 
 What issues are you facing?
-- 
+- Time constraints
