@@ -455,13 +455,14 @@ What issues are you facing?
 ### Prem
 
 What did you do?
-- 
+- Trying to do device login 
 
 What will you do?
-- 
+- Notification stuff and all the testing
 
 What issues are you facing?
-- 
+- Unable to figure out the device login
+- Need to revamp notifications
 
 ### Cainan
 
